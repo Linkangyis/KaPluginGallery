@@ -1,0 +1,15 @@
+# Local projects and production masters
+*.kaproj
+*.zip
+*.ai
+*.cdr
+*.dxf
+*.tif
+*.tiff
+*.psd
+*.blend
+*.glb
+*.rgba
+*.bin
+.DS_Store
+Thumbs.db
