@@ -21,6 +21,15 @@
 
 <p align="center"><sub>点击俯视图进入单件图册。封面按同一比例绘制，俯视图各自放大至画幅。</sub></p>
 
+## 下载工程
+
+| 作品 | 板件 | 直接下载 |
+| :--- | ---: | :--- |
+| [天坛祈年殿](works/qiniandian/README.md) | 386 片 | [↓ qiniandian.kaproj](https://raw.githubusercontent.com/Linkangyis/KaPluginGallery/main/works/qiniandian/qiniandian.kaproj)　7.50 MiB |
+| [应县木塔](works/yingxian/README.md) | 716 片 | [↓ yingxian.kaproj](https://raw.githubusercontent.com/Linkangyis/KaPluginGallery/main/works/yingxian/yingxian.kaproj)　5.24 MiB |
+
+用 [KaPlugin Editor](https://github.com/Linkangyis/KaPlugin) 按 **Ctrl + O** 打开下载的 `.kaproj` 文件，无需解压。工程内含板件、贴图和装配步骤。
+
 ## 屋檐拼到一半
 
 <table>
@@ -63,7 +72,7 @@
 
 <p align="center">
   <b>KaPlugin Gallery</b>　·　中国古建拼装模型<br>
-  <sub>图像与装配动图均由 KaPlugin 工程渲染。作品集仅展示模型，未附工程源文件、印刷稿或生产刀线。</sub>
+  <sub>展图与装配动图均由对应工程渲染。打样前请按实际板厚、刀缝和装配间隙进行生产检查与试插。</sub>
 </p>
 
 <p align="center">

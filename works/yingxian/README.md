@@ -2,6 +2,8 @@
 
 # 应县木塔 · 双坡飞檐
 
+**[↓ 下载应县木塔工程 · yingxian.kaproj](https://raw.githubusercontent.com/Linkangyis/KaPluginGallery/main/works/yingxian/yingxian.kaproj)**　5.24 MiB　·　含贴图与 270 步装配。用 [KaPlugin Editor](https://github.com/Linkangyis/KaPlugin) 直接打开，无需解压。
+
 [![应县木塔三维全景，五层回廊之间布置六重青瓦屋檐，绿色垂脊从檐角挑出。](cover.jpg)](overview.jpg)
 
 沿着朱色回廊往上数，能数出五层。换成数屋檐，却有六重。多出来的那一重在首层，最下面的两道檐口一上一下，伸出外廊的距离也不同。

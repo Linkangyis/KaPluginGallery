@@ -1,5 +1,7 @@
 # Local projects and production masters
 *.kaproj
+!works/qiniandian/qiniandian.kaproj
+!works/yingxian/yingxian.kaproj
 *.zip
 *.ai
 *.cdr

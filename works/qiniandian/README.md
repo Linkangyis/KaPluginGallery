@@ -2,6 +2,8 @@
 
 # 天坛祈年殿 · 三重圆檐
 
+**[↓ 下载天坛祈年殿工程 · qiniandian.kaproj](https://raw.githubusercontent.com/Linkangyis/KaPluginGallery/main/works/qiniandian/qiniandian.kaproj)**　7.50 MiB　·　含贴图与 43 步装配。用 [KaPlugin Editor](https://github.com/Linkangyis/KaPlugin) 直接打开，无需解压。
+
 [![天坛祈年殿三维全景，三层白色坛台托起朱门、蓝檐与金色宝顶。](cover.jpg)](overview.jpg)
 
 一片弧椽侧看像一笔上挑的弧线。把它沿圆周排开，椽尾就连成了屋檐。从下往上数，三重檐分别用了 **84、64、32 片**，合计 180 片，占整座模型近一半。
